@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FactoryFlow</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main id="splash-view" class="splash-page">
+    <section class="splash-card">
+      <img class="splash-logo" src="/static/factoryflow-splash-logo.png" alt="FactoryFlow manufacturing logo">
+      <h1>FactoryFlow</h1>
+      <p>Manufacturing Excellence<br>Streamlined</p>
+      <div class="splash-dots" aria-hidden="true"><span></span><span></span><b></b><span></span><span></span></div>
+    </section>
+  </main>
+
+  <main id="login-view" class="login-page hidden">
+    <section class="login-card">
+      <form id="login-form" novalidate>
+        <h2>Welcome back</h2>
+        <p class="muted login-subtitle">Login to continue</p>
+        <label>Email<input id="email" type="email" value="manager@factoryflow.com" autocomplete="email" required></label>
+        <label>Password<input id="password" type="password" value="factory123" autocomplete="current-password" required></label>
+        <a class="forgot-link" href="#">Forgot Password?</a>
+        <p id="login-error" class="error" role="alert"></p>
+        <button class="primary" type="submit">Sign in</button>
+      </form>
+      <p class="continue-label">or continue with</p>
+      <div class="platform-actions" aria-label="Mobile platform sign in">
+        <button type="button" class="platform-button android" title="Continue with Android">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9h10v7.5A2.5 2.5 0 0 1 14.5 19h-5A2.5 2.5 0 0 1 7 16.5V9ZM9 5 7.8 3M15 5l1.2-2M6 10H4M20 10h-2M9 19v2M15 19v2"/></svg>
+        </button>
+        <button type="button" class="platform-button ios" title="Continue with iOS">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 13.5c0 2.7 2.2 3.6 2.3 3.7-.1.3-.4 1.3-1.2 2.4-.7 1-1.4 2-2.6 2s-1.5-.6-2.8-.6-1.7.6-2.8.6-2-.9-2.7-2c-1.5-2.1-2.6-6-.9-8.6.8-1.3 2.2-2.1 3.7-2.1 1.2 0 2.2.7 2.8.7.6 0 1.8-.8 3.1-.7.5 0 2 .2 3 1.6-.1.1-1.9 1.1-1.9 3ZM14.8 6.8c.6-.7 1-1.7.9-2.8-.9.1-1.9.6-2.5 1.3-.6.7-1 1.6-.9 2.6.9.1 1.9-.4 2.5-1.1Z"/></svg>
+        </button>
+      </div>
+      <p class="hint">Don't have an account? <strong>Sign Up</strong></p>
+    </section>
+  </main>
+
+  <main id="app-view" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="side-brand"><span class="brand-mark small">FF</span><span>FactoryFlow</span></div>
+      <nav id="navigation" aria-label="Primary navigation">
+        <button data-page="dashboard" class="active"><span>▦</span> Dashboard</button>
+        <button data-page="orders"><span>≡</span> Orders</button>
+        <button data-page="clients"><span>♙</span> Clients</button>
+        <button data-page="production"><span>↗</span> Production</button>
+        <button data-page="inventory"><span>□</span> Inventory</button>
+        <button data-page="tasks"><span>✓</span> Tasks</button>
+        <button data-page="employees"><span>E</span> Employees</button>
+        <button data-page="quality"><span>Q</span> Quality</button>
+        <button data-page="dispatches"><span>D</span> Dispatches</button>
+        <button data-page="reports"><span>R</span> Reports</button>
+      </nav>
+      <div class="side-user"><div id="avatar">JD</div><div><b id="user-name">John Doe</b><small id="user-role">Production Manager</small></div></div>
+    </aside>
+    <section class="workspace">
+      <header><div><p class="eyebrow" id="crumb">OVERVIEW</p><h1 id="page-title">Dashboard</h1></div><button class="profile-button" id="profile-button" title="Profile">JD</button></header>
+      <div id="page-content" class="page-content" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
