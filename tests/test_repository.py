@@ -17,5 +17,6 @@ def test_demo_login_validates_credentials():
     """Verify demo login accepts valid local credentials and rejects bad input."""
 
     auth = AuthService(base_url="")
-    assert auth.login("manager@factoryflow.com", "secret1")[0] is True
+    assert auth.login("admin@factoryflow.com", "factory123")[0] is True
     assert auth.login("invalid", "x")[0] is False
+    assert auth.login("admin@factoryflow.com", "wrongpass")[0] is False

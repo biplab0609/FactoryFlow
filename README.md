@@ -26,9 +26,20 @@ Web demo accounts (all use password `factory123`):
 
 | Email | Role |
 | --- | --- |
-| `manager@factoryflow.com` | Production Manager |
-| `owner@factoryflow.com` | Factory Owner |
-| `inventory@factoryflow.com` | Inventory Manager |
+| `admin@factoryflow.com` | Admin |
+| `employee@factoryflow.com` | Employee |
+| `client@factoryflow.com` | Client |
+| `manager@factoryflow.com` | Employee alias |
+| `owner@factoryflow.com` | Admin alias |
+| `inventory@factoryflow.com` | Employee alias |
+
+## Current feature scope
+
+- Role-based access for admin, employee, and client users.
+- Client onboarding and employee onboarding from the web app.
+- Order add and edit flows for production staff.
+- Task status, priority, assignee, and due-date updates.
+- Inventory summary updates for stock counts and daily movement.
 
 ## Android release
 
